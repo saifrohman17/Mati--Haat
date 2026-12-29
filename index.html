@@ -108,7 +108,7 @@ products.forEach((p,i)=>{
   <h2>${p.name}</h2><div class="price">৳ ${bn(p.price)}</div>
   <button class="add" ${p.out?"disabled":""}>${p.out?"স্টক শেষ":"কার্টে রাখুন"}</button>`;
   a.querySelector(".pic").onclick=()=>openZoom(p);
-  a.querySelector(".add").onclick=()=>{qty[i]=(qty[i]||0)+1;update()};
+  a.querySelector(".add").onclick=()=>{qty[i]=(qty[i]||0)+1;update();$("cart").showModal()};
   $("grid").append(a);
 });
 

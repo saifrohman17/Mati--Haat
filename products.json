@@ -59,6 +59,15 @@
     "color": "#292929",
     "available": true,
     "image": "file_000000003e749211b94ab1d2e7da5820.png"
-  }
-]
+   },
+   {
+      "id": 7,
+      "name": "মাটির ব্যাংক",
+      "size": "মাঝারি",
+      "price": 100,
+      "shape": "pot",
+      "color": "#b2512a",
+      "available": true
+    }
+  ]
 }

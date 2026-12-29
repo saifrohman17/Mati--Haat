@@ -21,15 +21,17 @@
       "color": "#a65e3b",
       "available": true
     },
-    {
-      "id": 3,
-      "name": "গ্লাস ",
-      "size": "সাধারণ",
-      "price": 120,
-      "shape": "cup",
-      "color": "#c28a61",
-      "available": true
-    },
+ {
+  "id": 3,
+  "name": "গ্লাস",
+  "size": "সাধারণ",
+  "price": 120,
+  "shape": "cup",
+  "color": "#c28a61",
+  "available": true,
+  "image": "https://raw.githubusercontent.com/saifrohman17/mati-ghor/main/file_0000000061e09211806928df6afc129a.png"
+}   
+
     {
       "id": 4,
       "name": "মাটির জগ",

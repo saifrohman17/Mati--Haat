@@ -49,6 +49,18 @@
       "shape": "pot",
       "color": "#94583b",
       "available": true
-    }
-  ]
+    },
+  
+    },
+  {
+    "id": 6,
+    "name": "মাটির কলস",
+    "size": "সাধারণ",
+    "price": 120,
+    "shape": "pot",
+    "color": "#292929",
+    "available": true,
+    "image": "images/matir-kolosh.png"
+  }
+]
 }
